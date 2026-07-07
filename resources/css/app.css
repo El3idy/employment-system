@@ -1,0 +1,6 @@
+
+@import '/resources/css/profile.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
